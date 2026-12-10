@@ -1,0 +1,13 @@
+Practical 26
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Relevant Details / Concept Used:
+Structure declaration, structure variable, array of structures and field access.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

@@ -1,0 +1,13 @@
+Practical 21
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Relevant Details / Concept Used:
+Storage classes and scope/lifetime using a function and global variable.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

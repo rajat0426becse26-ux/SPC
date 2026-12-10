@@ -1,0 +1,13 @@
+Practical 20
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Relevant Details / Concept Used:
+User-defined functions, return values, pointer parameters and function reuse.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

@@ -1,0 +1,13 @@
+Practical 8
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Relevant Details / Concept Used:
+Nested if-else, relational comparisons and ternary operator.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

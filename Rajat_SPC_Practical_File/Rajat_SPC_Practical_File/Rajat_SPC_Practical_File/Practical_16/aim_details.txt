@@ -1,0 +1,13 @@
+Practical 16
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write a program to print the following patterns:
+
+Relevant Details / Concept Used:
+Nested loops to print right-angled and inverted star patterns.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

@@ -1,0 +1,13 @@
+Practical 22
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Relevant Details / Concept Used:
+Two-dimensional arrays, loops, averages, maximum and matrix addition.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

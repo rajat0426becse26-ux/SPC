@@ -1,0 +1,13 @@
+Practical 30
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Relevant Details / Concept Used:
+String input and use of strlen, strcpy, strcat and strcmp.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

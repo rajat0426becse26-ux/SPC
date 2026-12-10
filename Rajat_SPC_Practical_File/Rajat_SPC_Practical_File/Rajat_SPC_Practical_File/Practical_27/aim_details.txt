@@ -1,0 +1,13 @@
+Practical 27
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Relevant Details / Concept Used:
+Structure members, normalization of inches and arithmetic on structures.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

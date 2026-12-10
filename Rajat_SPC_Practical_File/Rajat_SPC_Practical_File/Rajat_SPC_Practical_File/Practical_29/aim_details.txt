@@ -1,0 +1,13 @@
+Practical 29
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Relevant Details / Concept Used:
+Array of structures, input/output of records and field access.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

@@ -1,0 +1,13 @@
+Practical 18
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Relevant Details / Concept Used:
+break, continue and goto demonstrations with Fibonacci and even sum.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

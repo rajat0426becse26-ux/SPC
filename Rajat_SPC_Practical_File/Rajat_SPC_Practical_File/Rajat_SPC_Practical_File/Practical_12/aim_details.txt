@@ -1,0 +1,13 @@
+Practical 12
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Create a program to check a number is Armstrong or not using for loop.
+
+Relevant Details / Concept Used:
+Digit extraction using modulus/division and power calculation.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

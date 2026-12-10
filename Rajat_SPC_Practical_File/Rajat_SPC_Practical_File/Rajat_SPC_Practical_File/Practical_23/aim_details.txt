@@ -1,0 +1,13 @@
+Practical 23
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Relevant Details / Concept Used:
+Array traversal, nested loops and duplicate detection.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

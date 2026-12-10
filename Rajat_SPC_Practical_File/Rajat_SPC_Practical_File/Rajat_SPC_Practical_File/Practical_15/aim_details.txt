@@ -1,0 +1,13 @@
+Practical 15
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+Relevant Details / Concept Used:
+Switch-case selection, character cases and sign checks.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

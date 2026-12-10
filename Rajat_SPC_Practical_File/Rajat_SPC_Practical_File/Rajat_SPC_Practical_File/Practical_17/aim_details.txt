@@ -1,0 +1,13 @@
+Practical 17
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write the program to print the following pattern:
+
+Relevant Details / Concept Used:
+Nested loops and arithmetic to generate a formatted multiplication table.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

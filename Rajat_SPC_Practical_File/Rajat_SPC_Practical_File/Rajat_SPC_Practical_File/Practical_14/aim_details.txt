@@ -1,0 +1,13 @@
+Practical 14
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Relevant Details / Concept Used:
+Loop iteration and updating previous/current terms.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

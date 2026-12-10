@@ -1,0 +1,13 @@
+Practical 25
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Use array concept to find transpose of a Matrix.
+
+Relevant Details / Concept Used:
+Two-dimensional arrays and row-column interchange for transpose.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

@@ -1,0 +1,13 @@
+Practical 2
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Relevant Details / Concept Used:
+Header file, main function, block structure, single-line and multi-line comments.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.

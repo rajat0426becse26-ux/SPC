@@ -1,0 +1,13 @@
+Practical 6
+Course: Structured Programming Concepts (26CSE0106)
+Student Name: Rajat
+Roll No.: 2610990426
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Relevant Details / Concept Used:
+signed, unsigned, short and long integer types; sizeof operator.
+
+Source:
+Prepared from the uploaded Structured Programming Concepts practical file.
